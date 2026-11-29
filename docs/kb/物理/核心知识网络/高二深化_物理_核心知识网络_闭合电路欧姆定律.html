@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【闭合电路欧姆定律】电动势、内阻与路端电压 · 申悦学习 · AI 指导物理学习</title>
+<meta name="description" content="知识库 · 【闭合电路欧姆定律】电动势、内阻与路端电压">
+<link rel="stylesheet" href="../../../assets/style.css">
+
+<link rel="stylesheet" href="../../../assets/katex/katex.min.css">
+<script defer src="../../../assets/katex/katex.min.js"></script>
+<script defer src="../../../assets/katex/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'$$',right:'$$',display:true},
+    {left:'$',right:'$',display:false}
+  ]});"></script>
+
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../../index.html">🌕 申悦学习 · AI 指导物理学习</a>
+<nav class="site-nav">
+<a href="../../../index.html">首页</a>
+<a href="../../../plan.html">3天辅导计划</a>
+<a href="../../../parent-guide.html">速成指南·静电场</a>
+<a href="../../../parent-guide-momentum.html">速成指南·动量</a>
+<a href="../../../holiday-framework.html">长假专项框架</a>
+<a href="../../../kb/index.html">知识库</a>
+</nav>
+</div></header>
+<main class="page">
+<h1>【闭合电路欧姆定律】电动势、内阻与路端电压</h1>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>来源</strong></td>
+<td>人教版必修三 第十二章《电能 能量守恒定律》第 2 节（期中期末压轴高频）</td>
+</tr>
+<tr>
+<td><strong>时间标签</strong></td>
+<td>#高二深化</td>
+</tr>
+<tr>
+<td><strong>难度</strong></td>
+<td>★★★☆☆</td>
+</tr>
+<tr>
+<td><strong>状态</strong></td>
+<td>❌未理解（2026-11-29 建卡，待摸底实测）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>核心内容</h2>
+<p><strong>1. 电动势 $E$——电源的&quot;总劲&quot;，电压只是&quot;分到的劲&quot;</strong></p>
+<ul>
+<li>电动势 $E$：电源把其他形式的能转化为电能的本领，由电源<strong>本身</strong>决定（新电池约 1.5 V），与接不接电路无关。</li>
+<li>电压 $U$：只是电动势在外电路上&quot;分到&quot;的那一部分。</li>
+<li>⚠️ 常见误区：「电动势就是电压」——错。电动势是&quot;水泵的总扬程&quot;，电压是&quot;送到你家的水压&quot;。</li>
+</ul>
+<p><strong>2. 闭合电路欧姆定律</strong>
+$$I = \frac{E}{R + r}$$</p>
+<ul>
+<li>$E$：电动势；$R$：外电路总电阻；$r$：电源<strong>内阻</strong>（电源自己也是一段&quot;难走的水管&quot;）。</li>
+<li>等价形式：$E = U_外 + U_内 = U + Ir$——总劲 = 外电路分到的 + 内阻消耗掉的。</li>
+</ul>
+<p><strong>3. 路端电压 $U = E - Ir$（本章灵魂公式）</strong></p>
+<ul>
+<li>外电阻 $R$ 增大 → 电流 $I$ 减小 → 内耗 $Ir$ 减小 → <strong>路端电压 $U$ 增大</strong>；</li>
+<li>开路（断路）时 $I = 0$，$U = E$——这就是用电压表直接测电池&quot;近似电动势&quot;的原理；</li>
+<li>短路时 $R = 0$，$I = E/r$ 很大——危险，烧电源。</li>
+</ul>
+<p><strong>4. 动态分析口诀：&quot;串反并同&quot;</strong></p>
+<ul>
+<li>某个电阻变化时：与它<strong>串联</strong>的部分，电流电压变化方向与它<strong>相反</strong>；与它<strong>并联</strong>的部分，变化方向与它<strong>相同</strong>。</li>
+<li>例：滑动变阻器阻值调大 → 与它串联的灯变暗（电流减），与它并联的灯变亮（分到的电压增）。</li>
+</ul>
+<p><strong>5. 电源输出功率与效率（进阶，压轴最后一问常见）</strong></p>
+<ul>
+<li>输出功率 $P_出 = UI$，当<strong>外电阻 $R = r$ 时输出功率最大</strong>（效率却只有 50%，不是最高效）。</li>
+<li>效率 $\eta = \dfrac{U}{E} = \dfrac{R}{R + r}$，$R$ 越大效率越高。</li>
+</ul>
+<h2>🗣️ 费曼讲解（讲给零基础的人听）</h2>
+<p>把电源想成一个<strong>送水站</strong>：</p>
+<ul>
+<li><strong>电动势</strong>是水泵的总扬程——水泵铭牌上写着&quot;能把水抬高 10 米&quot;，这是它的本身能耐，跟接什么水管无关。</li>
+<li><strong>内阻</strong>是水泵自己内部那根又细又旧的管子：水必须先流过它才能出厂，所以总扬程里总有一小段白白消耗在站内。</li>
+<li><strong>路端电压</strong>是真正送到小区的水压 = 总扬程 − 站内消耗。用水高峰（外电阻小、电流大）时，站内消耗大，送到家的水压就明显下降——这就是为什么<strong>灯全开时灯泡会变暗、电动车爬坡时车灯发蔫</strong>。</li>
+<li>新电池内阻小、旧电池内阻大：遥控器用久了，不是电池&quot;没电&quot;，而是站内管子锈得厉害，一用水水压就垮，所以测着电压还行、一带动电器就不行。</li>
+</ul>
+<h2>📝 解题示范（一道典型题完整流程）</h2>
+<blockquote>
+<p>题：电源 $E = 6\text{ V}$、$r = 1\ \Omega$。外接 $R = 5\ \Omega$ 时，路端电压是多少？把 $R$ 换成 $11\ \Omega$ 后呢？（期中期末必考原型题）</p>
+</blockquote>
+<ol>
+<li>第一步：闭合电路欧姆定律求电流 $I = \dfrac{E}{R+r} = \dfrac{6}{5+1} = 1\text{ A}$。</li>
+<li>第二步：路端电压 $U = E - Ir = 6 - 1\times1 = 5\text{ V}$（即 $R$ 两端电压：$1\text{ A} \times 5\ \Omega = 5\text{ V}$ ✓）。</li>
+<li>第三步：换 $R = 11\ \Omega$：$I' = \dfrac{6}{11+1} = 0.5\text{ A}$，$U' = 6 - 0.5\times1 = 5.5\text{ V}$。</li>
+<li><strong>检验</strong>：外电阻从 5 增到 11（变大），路端电压从 5 增到 5.5（变大）——符合&quot;$R$ 增 → $U$ 增&quot;；且都小于 $E=6$，不会反超 ✓。</li>
+</ol>
+<h2>✅ 复盘要点（自测清单，能讲清即打勾）</h2>
+<ul>
+<li>[ ] 能用&quot;送水站&quot;类比讲清电动势、内阻、路端电压三者的关系</li>
+<li>[ ] 能默写 $I = \dfrac{E}{R+r}$ 和 $U = E - Ir$，并说出每个字母的含义</li>
+<li>[ ] 能解释&quot;为什么灯全开时灯泡变暗&quot;（用电高峰水压类比）</li>
+<li>[ ] 能解释&quot;电压表直接接电池两极，读数近似等于电动势&quot;的原因</li>
+<li>[ ] 会用&quot;串反并同&quot;判断滑变阻值变化时各灯亮度变化，不靠背结论能推一遍</li>
+<li>[ ] 知道 $R = r$ 时输出功率最大，且此时效率只有 50%（最大输出 ≠ 最高效率）</li>
+</ul>
+<hr />
+<h2>关联卡片</h2>
+<ul>
+<li><a href="%E9%AB%98%E4%BA%8C%E6%B7%B1%E5%8C%96_%E7%89%A9%E7%90%86_%E6%A0%B8%E5%BF%83%E7%9F%A5%E8%AF%86%E7%BD%91%E7%BB%9C_%E7%94%B5%E8%B7%AF%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5.html">电路及其应用核心概念</a> — 串并联与电阻定律是本章地基</li>
+<li><a href="%E9%AB%98%E4%BA%8C%E6%B7%B1%E5%8C%96_%E7%89%A9%E7%90%86_%E6%A0%B8%E5%BF%83%E7%9F%A5%E8%AF%86%E7%BD%91%E7%BB%9C_%E7%94%B5%E5%9C%BA%E5%BC%BA%E5%BA%A6%E4%B8%8E%E5%BA%93%E4%BB%91%E5%AE%9A%E5%BE%8B.html">电场强度与库仑定律</a> — 静电场主线，期末综合题常与电路拼接</li>
+<li><a href="../%E5%85%B8%E5%9E%8B%E9%A2%98%E5%9E%8B%E4%B8%8E%E6%96%B9%E6%B3%95/%E9%AB%98%E4%BA%8C%E6%B7%B1%E5%8C%96_%E7%89%A9%E7%90%86_%E5%85%B8%E5%9E%8B%E9%A2%98%E5%9E%8B%E4%B8%8E%E6%96%B9%E6%B3%95_%E6%80%9D%E6%83%B3%E6%96%B9%E6%B3%95_%E6%81%B0%E5%A5%BD%E4%B8%B4%E7%95%8C%E6%9D%A1%E4%BB%B6%E5%AD%97%E5%85%B8.html">思想方法·&quot;恰好&quot;临界条件字典</a> — &quot;$R=r$ 时功率最大&quot;就是一条临界条件</li>
+<li><a href="../%E6%98%93%E9%94%99%E8%AD%A6%E7%A4%BA%E4%B8%8E%E8%BE%A8%E6%9E%90/%E9%AB%98%E4%BA%8C%E6%B7%B1%E5%8C%96_%E7%89%A9%E7%90%86_%E6%98%93%E9%94%99%E8%AD%A6%E7%A4%BA%E4%B8%8E%E8%BE%A8%E6%9E%90_%E9%9D%99%E7%94%B5%E5%9C%BA%E5%B8%B8%E8%A7%81%E9%99%B7%E9%98%B1.html">静电场常见陷阱</a> — 同款陷阱卡思路，电路陷阱卡待建</li>
+</ul>
+<hr />
+<h2>备注</h2>
+<ul>
+<li>2026-11-29 建卡：期中已过（未见试卷入库），按教学进度推断学校已进入第十二章，继续主动补盲。</li>
+<li>待建：①电路常见陷阱卡（&quot;串反并同&quot;误用、含容电路、故障判断）；②电学实验卡（测电池电动势和内阻——本定律的配套实验，期末必考）；③月考+期中两份试卷入库分析仍待家庭端提供。</li>
+</ul>
+
+</main>
+<button class="print-btn" onclick="window.print()">🖨️ 打印本页</button>
+<footer class="footer"><div class="wrap">
+<span>陪伴申悦一路到 2028 高考</span>
+<span>内容维护：修改 Markdown 源文件后运行 <code>python build_site.py</code> 重新生成</span>
+</div></footer>
+</body>
+</html>
